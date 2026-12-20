@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class HelloController {
     @GetMapping
     public String hello(){
-        return ""Hello Imane! CI/CD with Jenkins and Docker :)";
+        return "Hello Imane! CI/CD with Jenkins and Docker :)";
     }
 
     @GetMapping("/user")
